@@ -1,0 +1,41 @@
+li {
+    color: gray;
+}
+.ingrediente_faltante{
+    color:red;
+}
+
+#ingrediente_secreto{
+    color: blue;
+}
+/* acceder al elemento por el valor del atributo src */
+img[src="https://images.alphacoders.com/663/thumb-1920-663786.jpg"]{
+    width: 100%;
+}
+
+/* Selecciona todas las imágenes (<img>) cuyo src termina en .jpg 
+    img[src$="jpg"]{
+    width: 100%;
+}
+*/
+/* Selecciona todas las imágenes (<img>) cuyo src comienza con pepito
+    img[src^="pepito"] {
+    width:100%;    
+}
+*/
+/* selecciona cualquier <strong> que esté dentro de un <ul>, 
+aunque haya muchos elementos entre medio.*/
+ul strong{
+    color: red;
+}
+/* Si queremos darle estilo a un hijo directo un ejemplo seria ul > strong {
+
+} */
+ /* SELECTOR ADYACENTE */
+h1 + p {
+    color: blue;
+}
+/* SELECTOR DE HERMANOS GENERALES */
+h2 ~ p {
+    color: orange;
+}

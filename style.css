@@ -1,0 +1,619 @@
+html {
+  background-color: rgb(255, 170, 0);
+  margin: 0;
+}
+body{
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  font-family: montserrat;
+
+}
+p{
+  font-size: 13px;
+  font-style: italic;
+  /* Alinear el texto */
+  text-align:center ;
+  padding: 20px;
+  background-color: lightcoral;
+}
+h1{
+  text-align: center;
+  padding: 10px 0px;
+  font-size: 22px;
+  margin: 0;
+}
+h2{
+  font-size: 14px;
+  font-weight: 100;
+  letter-spacing: 2px;
+  margin-left: 30px;
+}
+a{
+  text-decoration: none;
+  margin: 10px;
+  background-color: transparent;
+  font-family: sans-serif;
+  color: white;
+}
+
+form {
+  background-color: red;
+}
+fieldset{
+  border-radius: 5px;
+  border: 1px solid #666;
+  padding: 8px 6px 20px 6px;
+  margin: 20px;
+}
+legend{
+  padding: 0 6px;
+  color: #666;
+}
+details{
+  color: #eee;
+  background-color: transparent;
+  border: 1px solid #ddd;
+  margin: 20px;
+  padding: 9px;
+  border-bottom: none;
+  font-family: sans-serif;
+  font-size: 22px;
+  line-height: 2;
+}
+details[open]{
+  border: 1px solid #ddd;
+  
+  /* Para que cuando este abierto se ponga en negrita  font-weight*/
+  font-weight: bold;
+}
+summary{
+  background-color:transparent;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 9px;
+
+}
+label{
+  font-size:12px;
+  line-height: 2;
+  color: #ddd;
+}
+table{
+  width: 500px;
+  margin: 30px auto;
+  box-shadow: 0 0 25px 0 #0007;
+  line-height: 2;
+  border-spacing: 12px;
+}
+td, th{
+  border-bottom: 1px solid #444;
+  text-align: center;
+}
+td{
+  color:#444;
+}
+video{
+  width: 100%;
+  height: 420px;
+  background: linear-gradient(#fff,#000,#fff);
+}
+code{
+  background-color: #444;
+  color: #fff;
+  padding: 3px;
+}
+.goku_1{
+  width: 273.5px;
+}
+
+/* Ingredientes que faltan para la receta estaran marcados en rojo */
+.ingrediente-faltante{
+  color:red;
+}
+#ingrediente-secreto{
+  color:blue;
+}
+/* Usamos font-weight:bold; para resaltar en negrita */
+.negrita{
+  font-weight: bold;
+}
+.espacio_entre_lineas_y_espacio_entre_letras{
+  line-height: 2.5;
+  /* Se suele utilizar para espaciar el texto de un boton */
+  letter-spacing: 15px;
+}
+.texto_tachado{
+  text-decoration: line-through;
+
+}
+.texto_en_mayus{
+  text-transform: uppercase;
+}
+/* editar la caja */
+.caja {
+  background-color: red;
+  height: 100px;
+  width: 300px;
+}
+.caja_interna_con_h1{
+  background-color: blue;
+  width: 300px;
+  height: 2px;
+}
+/* Nota los inputs para pantallas de celulares siempre van a tener el 100% del ancho de la pantalla */
+
+.formulario{
+  background-color: green;
+  padding: 30px;
+}
+.formulario_input{
+  width: 100%;
+  padding: 6px 10px;
+  background-color: black;
+  color: red;
+}
+.formulario_submit{
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  width: 50%;
+  color: white;
+}
+.box{
+  background-color: red;
+  height: 150px;
+  width: 150px;
+  margin: 10px ;
+}
+.card_html{
+  background-color: white;
+}
+.card{
+  background-color: #6ac;
+  color: white;
+  
+  max-width: 300px;
+  /* Para centrar horizontalmente nuestra tarjeta en medio de la pagina usamos margin:auto;*/
+  margin: auto;
+  margin-top: 5vh;
+  text-align: center;
+  padding: 20px;
+  box-shadow: 0 0 30px #0006;
+  border-radius: 6px;
+}
+.card_p{
+  text-align:justify;
+  color: white;
+  font-family: sans-serif;
+  font-style: normal;
+  background-color: transparent;
+}
+.card_img{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #0007;
+}
+.card_h2{
+  margin: 0;
+}
+.bordes{
+  background-color: red;
+  width: 200px;
+  margin: auto;
+  text-align: center;
+  margin-top:10px;
+  margin-bottom: 30px;
+}
+.bordes_caja{
+  /* se puede darle las 3 propiedades (tamaño, estilo y color) usando solo border de la siguiente manera
+  border: 3px solid black; <- se le esta diciendo que haga borde de px estilo solid y de color black*/
+  border-color: rgb(255, 255, 255);
+  border-style:dashed;
+  border-width: 3px;
+  /* border radius es diferente al darle la medida en pixeles a en porcentaje... probar */
+  border-radius: 6px;
+}
+.bordes_caja2{
+  /* Para simplificar esto podemos usar esto: border-top: 3px solid black; no tendriamos que escribir todo como aparece acontinuación */
+  border-top-width:3px;
+  border-top-style: solid;
+  border-top-color: rgb(255, 255, 255);
+  border-bottom-style: dashed;
+  border-bottom-color:blue;
+  border-bottom-width: 6px;
+  
+}
+.bordes_caja3{
+  border: 5px solid blue;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.bordes_html{
+  background-color: rgb(0, 0, 0);
+}
+.bordes_input{
+  margin: 5px;
+  padding: 6px 9px;
+  border: none;
+  border-bottom: 1px solid white;
+  background-color: transparent;
+  color: greenyellow;
+  /*Se le podria dar un bonito border radius... probar.. 
+  border-radius: 8px; */
+  max-width: 500px;
+  margin: auto;
+  width: 90%;
+  display: block;
+
+}
+.bordes_submit{
+  border-style: none;
+  
+}
+.bordes_form{
+  background-color: transparent;
+}
+.box-sizing_html{
+  background-color: rgb(154, 164, 166);
+  color:red;
+}
+.box-sizing{
+  width: 250px;
+  height: 250px;
+  background-color: black;
+  border: 3px solid blue;
+  margin: 10px;
+  text-align: center;
+  
+}
+.box_1{
+  padding: 20px;
+  margin: 20px;
+  box-sizing: border-box;
+}
+
+.box_2{
+  box-sizing: border-box;
+  padding: 20px;
+  margin: 20px;
+}
+.box-sizing_img{
+  width: 100%;
+  height: 100%;
+}
+.box-sizing_p{
+  width: 35%;
+  padding: 20px 50px;
+  background-color: rgb(178, 201, 223);
+  margin: 20px auto;
+  color: rgb(53, 121, 144);
+  border-top: 2px solid rgb(53, 121, 144);
+  margin-top: 30px;
+  font-family: sans-serif;
+  font-weight: bold;
+  font-style:normal ;
+  font-size:medium;
+}
+
+.udm-h1 {
+  margin: 0;
+  padding: 0;
+  text-align: start;
+  font-size: 20px;
+}
+
+.udm-p {
+  background-color: transparent;
+  font-family: sans-serif;
+  font-style: normal;
+  padding: 0;
+  text-align: left;
+  color: #555;
+}
+.udm-div{
+  background-color:#ededed;
+  border-left: 5px solid #999;
+  padding: 20px;
+  font-family: sans-serif;
+}
+.udm-span{
+  color: #999;
+  font-size: 16px;
+  font-weight: 100;
+}
+
+.fondos-box1 {
+  width: 300px;
+  height: 300px;
+  background-color: #000;
+  background-image: url("https://i.pinimg.com/originals/e4/5c/eb/e45cebd38d0fa270a9d87d0e5e14ed34.jpg");
+  background-size:cover;
+  background-position: center;
+  margin: auto;
+  border-radius: 50%;
+  border: 2px solid rgb(0, 102, 255);
+  margin-top: 8vh;
+  box-sizing: border-box;
+}
+.fondos-html{
+  background-color: #48e;
+  color: white;
+  font-family: sans-serif;
+
+}
+.fondos-box2{
+  width: 300px;
+  height: 300px;
+  background-image: url("../goku.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: 2px solid black;
+  margin: 10px auto;
+  background-color: #00000080;
+  opacity: 85%;
+}
+.fondos-box3{
+  width: 100%;
+  height: 20vh;
+  background-image: url("https://wallpapers.com/images/hd/dragon-ball-characters-900-x-900-wallpaper-5soys9v84jdx94wv.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+.fondos-box3-hijo{
+  height: 100%;
+  width: 100%;
+  background-color: #0008;
+}
+.fondos_h2{
+  border-left: 3px solid rgb(135, 175, 235);
+  padding: 6px;
+  background-color: #999;
+  display: inline;
+  
+}
+.fondos_container_h1{
+  background-color: #0008;
+  margin-bottom: 10vh;
+}
+.fondos-box4{
+  width: 300px;
+  height: 300px;
+  background-image: url("esfera-del-dragon-7.png");
+  background-size: contain;
+  margin: 20vh auto;
+}
+.gradientes_html{
+  height: 100%;
+  background: linear-gradient(#000000, rgb(85, 0, 128));
+}
+
+.gradientes_box{
+  width: 200px;
+  height: 200px;
+  margin: 80px auto;
+}
+
+.gradientes_box1{
+  background: linear-gradient(yellow,green )
+}
+.gradientes_box2{
+  background:linear-gradient(#000, transparent);
+  position: relative;
+  z-index: 1;
+  margin-left:auto;
+}
+.gradientes_box3{
+  position: absolute;
+  top:85%;
+  width: 100vw;
+  height: 100vh;
+  background:linear-gradient(rgb(85,0,128), black);
+}
+
+.gradientes_h1{
+  color: white;
+  display: inline;
+  font-size: 32px;
+}
+.gradientes_container_h1{
+  text-align: center;
+  margin: 16px;
+  font-family: sans-serif;
+}
+
+.gradientes_body{
+  text-align: center;
+}
+.gradientes_2_html{
+  background-color: red;
+}
+.gradientes_2_h1{
+  color: white;
+  font-family: sans-serif;
+
+}
+.gradientes_2_div{
+  width: 300px;
+  height: 400px;
+  background: linear-gradient(to right, transparent 80%, #0009, green);
+  border-radius: 5px;
+  margin: 16px auto;
+  border-top: 6px solid #900;
+  transform: rotate(90deg);
+}
+.gradientes_2_h2{
+  font-family: sans-serif;
+  color: white;
+  font-weight: bold;
+}
+.gradientes_2_p{
+  background-color: transparent;
+  color: white;
+  font-family: sans-serif;
+  font-style:oblique;
+  text-align: justify;
+}
+.gradientes_2_div_2{
+  width: 300px;
+  height: 400px;
+  background:linear-gradient(transparent, #0009);
+  border-radius: 5px;
+  margin: auto;
+}
+.gradientes_2_img{
+  width: 100%;
+  height: 100%;
+}
+.gradientes_2_div_3{
+  width: 300px;
+  height: 400px;
+  background: radial-gradient(transparent, #000a);
+  margin: 16px auto;
+}
+.sombras_div1{
+  width: 280px;
+  /* height: 360px; */
+  background-color: #e2e2e2;
+  margin: auto;
+  margin-top: 20px;
+  /* el primer parametro indica la sombra horizontal, el segundo parametro es la sombra vertical, el tercer es el desenfoque, y el cuarto expansión*/
+  box-shadow: 0 0 40px 0 #0007;
+  box-sizing: border-box;
+  padding:20px;
+  font-family: sans-serif;
+  text-align: center;
+}
+.sombras_h2{
+  color: #444;
+  letter-spacing: 5px;
+  font-size: 24px;
+  margin-left: 0;
+  text-shadow: 0 0 5px #f88;
+
+}
+.sombras_p{
+  background-color: transparent;
+  color: black;
+  text-align: justify;
+  padding: 0;
+  margin: 0;
+  line-height: 1.5;
+  font-size: 14px;
+  text-shadow: 0 0 5px #f88;
+}
+.sombras_img{
+  width: 120px;
+  height: 120px;
+  border-radius: 100%;
+  box-shadow: 0 0 10px 0 #0007;
+}
+.sombras_img2{
+  width: 150px;
+  /* sombra para imagenes transparentes Este efecto me ha molado muchisimo jaja xd solo con imagenes transparentes */
+  filter: drop-shadow(0px 0px 5px rgba(0, 191, 255, 0.812));
+  margin: 20px auto;
+  display: block;
+  
+}
+.text_area_input , .textarea_textarea, .select{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 12px;
+  border: none;
+  /* Los <input> traen estilos por defecto del navegador, incluyendo un borde completo.
+👉 Entonces aunque pongas border-left, el borde general sigue ahí.
+💡 Solución: quitar el borde completo primero ejemplo:
+  input {
+  border: none;              
+  border-left: 2px solid #999; 
+  esto agrega solo el izquierdo 
+*/
+  border: 1px solid #666; /*recientemente cambie preferi bordear todos los lados*/
+  box-shadow: 0px 0px 15px #0001;
+  background-color: transparent;
+  border-radius: 4px;
+  color: #eee;
+}
+.textarea_textarea{
+  min-width: 100%;
+  /*
+  resize sirve para permitir que el usuario cambie el tamaño de un elemento directamente desde la interfaz (arrastrando desde una esquina o borde).
+  Se usa principalmente en elementos como <textarea>, aunque también puede aplicarse a otros elementos con ciertas condiciones.
+  Sintaxis básica:
+  .elemento {
+    resize: valor;
+  }
+  Valores más comunes:
+  none → No permite redimensionar (valor por defecto en muchos elementos).
+  both → Permite cambiar ancho y alto.
+  horizontal → Solo permite cambiar el ancho.
+  vertical → Solo permite cambiar el alto.
+  */
+  resize: none;
+  font-family: sans-serif;
+  min-height: 100px;
+  max-height: 400px;/*Si ya le dimos resize:none; el max-height no se efectua porque tenemos el resisear none*/
+  
+}
+.textarea_div{
+  padding: 10px 20px;
+}
+.textarea_form{
+  background-color: transparent;
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 20px 0;
+  box-shadow: 0 0 10px 0 rgba(255, 255, 255, 0.229);
+}
+.text_area_h2{
+  margin: 0;
+  letter-spacing: normal;
+  text-align: center;
+  font-size: 20px;
+  text-transform: uppercase;
+  font-weight: 100;
+  font-size: 22px;
+  padding: 10px;
+}
+.text_area_body{
+  margin: 0;
+  font-family: sans-serif;
+  color: #eee;
+}
+.textarea_html{
+  color:#444;
+  background:linear-gradient(to top, #333, #000);
+  font-family: sans-serif;
+}
+
+.text_area_input3{
+  width: auto;
+  height: 10px;
+}
+.option{
+  background-color:#222;
+}
+.details_summary_ul{
+  /* Cuando details esta desplegado o abierto le habiamos especificado que su font-weight sea bold
+  y lo que quiero es que el font-weight:bold; solo aplique al summary
+  entonces al ul le dejamos el font-weight en 100 y asi el resto de la fuente de details se vera normal*/
+  font-weight: 100;
+}
+.textarea_a{
+  color:#69f;
+  margin: 0;
+  text-decoration:underline;
+}
+.tablas_html{
+  background-color: white;
+}
+.pie_tabla{
+  border-style: none;
+    
+}
+.details_summary_html{
+    background:linear-gradient(to top, #333, #000);
+    height: 100vh;
+}

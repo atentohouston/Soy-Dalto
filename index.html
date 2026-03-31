@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- Importación de tipografia de google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="Musett-Dragon-Ballz-Dragon-Ball.256.png">
+    <!-- Las etiquetas meta tienen como finalidad de describir ciertos aspectos de nuestra web , proporciona información sobre nuestra web (No son visibles por el usuario promedio) Pero son importantes para el seo el posicionamiento web en los motores de busqueda-->
+    <!-- meta description Describir en 100 caracteres tu web -->
+    <meta name="description" content="Aprende html y css creando con todo lo repasado">
+    <!-- meta keywords palabras clave de que se trata nuestra web -->
+    <meta name="keywords" content="html, css, javascript, js, estilo, web">
+    <!-- meta autor define el autor de la web -->
+    <meta name="author" content="Jonathan Salinas">
+    <!-- meta robots Sirve principalmente para controlar:
+    Si una página debe aparecer en los resultados de búsqueda
+    Si los enlaces dentro de la página deben ser seguidos
+    Cómo se muestra el contenido en los resultados (snippets, caché, etc.)
+    ejemplo básico:
+    <meta name="robots" content="index, follow">
+    Valores más comunes
+    index → Permite que la página sea indexada (aparezca en buscadores)
+    noindex → Evita que la página aparezca en resultados
+    follow → Permite seguir los enlaces de la página
+    nofollow → No sigue los enlaces
+    si estamos creando una web que esta constantemente cambiando su contenido como por ejemplo una pagina del valor de una moneda
+    es recomendable usar <meta name="robots" content="noarchive"> Normalmente, los buscadores guardan una versión de tu página (una “copia”)
+    para que los usuarios puedan verla incluso si el sitio está caído entonces usar noarchive seria una opción para que google no este guardando
+    información desactualizada de nuestro sitio web.
+    hay mas meta robots como para que no se indexen las imagenes de nuestra web etc..
+    de todas las meta robots solo se recomiendas para casos puntuales.
+    -->
+    <meta name="title" content="Creando web">  <!-- meta title ya casi no se usa dicen... pero podemos indicar el titulo de nuestra página -->
+    
+    <!-- Los meta tags OG: (Open Graph) sirven para controlar cómo se ve tu página cuando se comparte en redes sociales. 
+    Fueron creados por Meta (cuando era Facebook) y hoy los usan muchas plataformas como Facebook, LinkedIn o WhatsApp.
+    ¿Para qué sirven?
+    Definen cosas como:
+    El título que aparece al compartir
+    La descripción
+    La imagen destacada
+    El tipo de contenido 
+    En resumen: hacen que tus links se vean bien y sean más atractivos al compartirlos.
+    <meta property="og:title" content="Mi página web">
+    <meta property="og:description" content="Esta es una descripción atractiva">
+    <meta property="og:image" content="https://example.com/imagen.jpg">
+    <meta property="og:url" content="https://example.com">
+    -->
+  </head>
+  <body>
+    
+    <em>hola</em>
+    <h1>Dragon ball gt</h1>
+    <p style="text-align: left; background-color: transparent;">La forma de mostrar un mensaje por consola en javascript
+      <!-- Cuando queremos mostrar codigo podemos usar la etiqueta code -->
+      <code>console.log("Hola Mundo");</code>
+    </p>
+    <ul>
+        <li><a href="enlaces/00-modelo_de_caja.html">Modelo de cajas</a></li>
+        <li><a href="enlaces/01-card.html">Card</a></li>
+        <li><a href="enlaces/03-bordes.html">Bordes</a></li>
+        <li><a href="enlaces/04-box-sizing.html">Box sizing</a></li>
+        <li><a href="enlaces/05-unidades_de_medida.html">Unidades de medida</a></li>
+        <li><a href="enlaces/06-fondos.html">Fondos</a></li>
+        <li><a href="enlaces/07-gradientes.html">Gradientes</a></li>
+        <li><a href="enlaces/09-sombras.html">Sombras</a></li>
+        <li><a href="enlaces/10-text_area.html">Text area, fieldset, legen, label, select, datalist</a></li>
+        <li><a href="enlaces/11-details_summary.html">Details and summary</a></li>
+        <li><a href="enlaces/13-tablas.html">Tablas</a></li>
+        <li><a href="enlaces/14-Audio-video.html">Audio y video</a></li>
+        <li><a href="enlaces/15-Selectores.html">Selectores</a></li>
+        
+    </ul>
+    <h2>Goku</h2>
+    <img src="goku.png" alt="imagen goku" class="goku_1" />
+    
+    <p class="texto_tachado">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugiat sed ea
+      illo amet culpa aliquam adipisci mollitia quaerat }aut officia voluptate
+      odio, inventore deserunt in dignissimos, aliquid, eveniet facilis error.
+    </p>
+    <input type="file" />
+    <h2>Ingredientes para la receta</h2>
+    <!-- el elemento <ul> se utiliza para crear listas desordenadas  -->
+    <ul>
+      <li class="ingrediente-faltante">Aceite</li>
+      <li>Harina</li>
+      <li>Leche</li>
+      <li class="ingrediente-faltnte">Sal</li>
+      <!--El atributo id se otorga solo a un elemento para identificar unicamente a ese elemento para despues y utilizar en js o css  -->
+      <li id="ingrediente-secreto">Levadura</li>
+    </ul>
+    <!-- Si vamos a poner un texto en negrita no lo hagamos con la etiqueta <b> hagamoslo desde CSS con la propiedad font-weight: bold; -->
+    <p>El siguiente <span class="negrita">Texto en negrita</span></p>
+    <p class="espacio_entre_lineas_y_espacio_entre_letras">
+      El siguiente texto tiene espaciado entre lineas Lorem ipsum dolor sit amet
+      consectetur adipisicing elit. Voluptatem esse eius mollitia alias natus,
+      possimus nihil quas at nam fugiat quos eos repudiandae ad cum nostrum
+      maxime ab. Quos, laborum.
+    </p>
+    <p class="texto_en_mayus">texto transformado a mayuscula</p>
+    <a href="tel:+56947753333">Llamar al +56 9 4775 3333</a>
+
+  </body>
+</html>

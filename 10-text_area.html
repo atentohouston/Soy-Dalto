@@ -1,0 +1,111 @@
+<!-- Aquí vi textarea y label -->
+<!DOCTYPE html>
+<html lang="es" class="textarea_html">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <title>textarea</title>
+</head>
+<body class="text_area_body">
+    
+    <form action="index.php" method="POST" class="textarea_form">
+        <h2 class="text_area_h2">Formulario de contacto</h2>
+        <fieldset>
+            <legend>INFORMACIÓN BÁSICA</legend>
+            <div class="textarea_div text_area_div1">
+                <label  class="textarea_label">Nombre completo
+                    <input type="text" placeholder="John Doe" class="text_area_input text_area_input1">
+                </label>
+            </div>
+            <div class="textarea_div text_area_div2">
+                <label class="textarea_label">Email
+                    <input type="email" placeholder="juan@mail.com" class="text_area_input text_area_input2">
+                </label>
+            </div>
+            <div class="textarea_div">
+                <label for="asunto" class="textarea_label">Asunto
+                    <input type="text" placeholder="Asunto de tu mensaje" class="text_area_input" id="asunto">
+                </label>
+            </div>
+        </fieldset>
+        <!-- Select y option -->
+        <div class="textarea_div div_select">
+            <label for="selección">Tipo de usuario
+                <select name="type_of_user" id="selección" class="select">
+                    <option value="user_1" class="option">Seguidor</option>
+                    <option value="user_2" class="option">Empresas</option>
+                    <option value="user_3" class="option">Otros</option>
+                </select>
+            </label>    
+        </div>
+        <!--Datalist y option  -->
+        
+        <div class="textarea_div div_select">
+            <label for="referente">Referente
+                <input list="referente" class="text_area_input">
+                <!-- El elemento que realmente recibe el valor es el <input>.
+                    El atributo list="referente" en el <input> conecta ese input con el <datalist id="referente">.
+                    Cuando el usuario escribe en el input, el navegador le muestra las opciones del datalist como sugerencias.
+                    Sin <input>, el <datalist> no aparece ni sirve de nada. -->
+                <datalist id="referente" name="type_of_user" class="select">
+                    <option value="YouTube" option">Un creador de contenido</option>
+                    <option value="Persona conocida"class="option"></option>
+                    <option value="Otros" class="option"></option>
+                </datalist>
+            </label>    
+        </div>
+
+        <div class="textarea_div text_area_div3">
+            <!-- se puede hacer que el textarea sea de solo lectura 
+            <textarea readonly>
+            Este texto no se puede editar
+            </textarea> 
+            Permite que el usuario vea y seleccione el texto, pero no lo modifique.
+            y cuando se envien los datos al servidor le contenido sera enviado.
+            si queremos que el contenido que estamos mostrando no se envie al servidor se debe usar el atributo disable
+            <textarea disable>Este contenido no se va a enviar al servidor </textarea>
+            -->
+            <!--para que el placeholder se vea se debe tener la etiqueta de apertura y de cierre en la misma linea-->
+            <label class="textarea_label">Mensaje
+                <textarea name="" id="" class="textarea_textarea" placeholder="Dejá tu mensaje..."></textarea> 
+            </label>
+        </div>
+        <div class="textarea_div text_area_div4">
+            <!--
+                LOS SIGUIENTE TIENE MUCHA IMPORTANCIA EN LOS ENLACES A LA HORA DE COMPARTIR UN ENLACE DE OTRO SITIO EN NUESTRA WEB. 
+                REDES SOCIALES UTILIZAN EL ATRIBUTO rel CON LAS 3 noopener, noreferrer y nofollow
+                noopener Qué es:
+                Un valor del atributo rel en un <a> que se usa normalmente junto con target="_blank".
+                Evita que la página abierta pueda acceder a window.opener del sitio que la abrió.
+                Protege:
+                Seguridad del sitio original frente a ataques de tabnabbing.
+                (Un atacante podría cambiar la página original si tuviera acceso a window.opener.)
+                sí se envía la URL de origen en la cabecera Referer.
+                
+                noreferrer Qué es:
+
+                También se usa en rel de <a>.
+                Evita enviar la cabecera Referer al sitio destino.
+                También tiene el efecto de noopener automáticamente en la mayoría de navegadores.
+                Protege:
+                Privacidad de la URL de origen → el sitio destino no sabe desde qué página viniste.
+                Seguridad frente a window.opener (similar a noopener)
+                
+                nofollow Qué es:
+                Parcial: el enlace puede ser rastreado, pero Google no lo usa para ranking
+                
+                redes sociales hacen esto <a href="http://tusitio.com" rel="noopener noreferrer nofollow">
+                noopener → seguridad frente a manipulación de la ventana.
+                noreferrer → privacidad, no comparte la URL de origen.
+                nofollow → SEO, no transmite autoridad. (no follow es como para no poner las manos al fuego por otras organizaciones)
+                -->
+            <!-- Aqui asocie el label con el input de typo checkbox usando for en vez de envolver el elemento input con el label -->
+            <label for="checkbox">Acepto los <a href="12-terminos_y_condiciones.html" class="textarea_a" target="_blank" rel="noopener noreferrer nofollow">terminos y condiciones</a></label>
+                <input type="checkbox" id="checkbox" class="text_area_input text_area_input3">
+            
+        </div>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
